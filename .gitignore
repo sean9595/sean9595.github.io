@@ -1,0 +1,10 @@
+# local build tools and source records (contain local paths), not part of the public site
+README.md
+build_data.py
+build_flight.py
+data_sources.json
+serve.py
+serve.sh
+.DS_Store
+__pycache__/
+
